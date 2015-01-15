@@ -6,10 +6,11 @@ A query of available STM32F4 chips from www.digikey.com was performed.  After re
 
 The data set can be found [here](https://github.com/jalcok1/capstone/STM32matrix.xlsx)
 
-Device  | Cost      | Availability | Memory  | Package  | Total | 
-----    | ----      | ----         | ----    | ----     | ----  |
-GH6     | 2         | 3            | 3       | 1        | 9     |
-GT6     | 2         | 2            | 3       | 3        | 10    | 
-ET6     | 3         | 2            | 2       | 3        | 10    | 
+Device (STM32F407Ixxx) | Cost      | Availability | Memory  | Package  | Total | 
+----                   | ----      | ----         | ----    | ----     | ----  |
+GH6                    | 2         | 3            | 3       | 1        | 9     |
+GT6                    | 2         | 2            | 3       | 3        | 10    | 
+ET6                    | 3         | 2            | 2       | 3        | 10    | 
+* Higher value indicates desired quality                                       |
 
 Ultimately the GT6 was selected because it had more memory than the ET6. The cost savings of the ET6 was not enough to justify its lower memory size.
