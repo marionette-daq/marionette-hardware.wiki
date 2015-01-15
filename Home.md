@@ -1,0 +1,15 @@
+Welcome to the marionette-hardware wiki!
+========
+
+### STM32 Chip selection: ###
+A query of available STM32F4 chips from www.digikey.com was performed.  After restricting the list to devices that had the peripherals desired, we were able to narrow the selection down to 3 devices in the STM32F407Ixxx chip set.
+
+The data set can be found [here](https://github.com/jalcok1/capstone/STM32matrix.xlsx)
+
+Device  | Cost      | Availability | Memory  | Package  | Total | 
+----    | ----      | ----         | ----    | ----     | ----  |
+GH6     | 2         | 3            | 3       | 1        | 9     |
+GT6     | 2         | 2            | 3       | 3        | 10    | 
+ET6     | 3         | 2            | 2       | 3        | 10    | 
+
+Ultimately the GT6 was selected because it had more memory than the ET6. The cost savings of the ET6 was not enough to justify its lower memory size.
