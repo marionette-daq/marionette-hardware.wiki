@@ -1,7 +1,9 @@
 ## Anti-Aliasing Filters
-The ADC inputs have anti aliasing filters used to restrict the bandwidth of the input signal to satisfy the sampling theorem. From what we can tell the 12-bit ADC on the STM can sample up to like 6Ms/s in interleaved mode. To verify this it we need to do some testing.  We decided to take a conservative approach and set the Nyquist frequency to 22 kHz.
+The ADC inputs have anti aliasing filters used to restrict the bandwidth of the input signal to satisfy the sampling theorem. From what we can tell the 12-bit ADC on the STM can sample up to like 6Ms/s in interleaved mode. Unfortunately due to time constraints we were not able to appropriately test and verify our sample rate for v1.  
 
-A Sallen-Key active low pass filter topology was decided for the filter.  This filter is a simple second order filter with a flat passband, and provides 18dB/octave attenuation.  
+We decided to take a conservative approach and set the Nyquist frequency to 22 kHz and oversample the analog input.  This allows us to relax the constraints of the anti-aliasing filter which in turn will reduce cost.
+
+A Sallen-Key LPF topology was selected for our anti-aliasing filter. This filter type is a simple active filter that provides a flat passband, 18dB/octive attenuation and because it is an active filter "infinite" input impedance (reduces the need for TVS diodes for ESD protection).
 
 The filter was designed using this online tool:
 * http://sim.okawa-denshi.jp/en/OPseikiLowkeisan.htm
