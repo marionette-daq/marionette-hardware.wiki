@@ -8,3 +8,5 @@ GH6                    | 2         | 3            | 3       | 1        | 9     |
 GT6                    | 2         | 2            | 3       | 3        | 10    | 
 ET6                    | 3         | 2            | 2       | 3        | 10    | 
 * Higher value indicates desired quality                                       |
+
+Ultimately the GT6 was selected because it had more memory than the ET6. The cost savings of the ET6 was not enough to justify its lower memory size.
