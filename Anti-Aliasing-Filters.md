@@ -3,7 +3,7 @@ The ADC inputs have anti aliasing filters used to restrict the bandwidth of the 
 
 We decided to take a conservative approach and set the Nyquist frequency to 22 kHz and oversample the analog input.  This allows us to relax the constraints of the anti-aliasing filter which in turn will reduce cost.
 
-A Sallen-Key LPF topology was selected for our anti-aliasing filter. This filter type is a simple active filter that provides a flat passband, 18dB/octive attenuation and because it is an active filter "infinite" input impedance (reduces the need for TVS diodes for ESD protection).
+A Sallen-Key LPF topology was selected for our anti-aliasing filter. This filter type is a simple 2nd order active filter that provides a flat passband, 18dB/octive attenuation and because it is an active filter "infinite" input impedance (reduces the need for TVS diodes for ESD protection).
 
 The filter was designed using this online tool:
 * http://sim.okawa-denshi.jp/en/OPseikiLowkeisan.htm
