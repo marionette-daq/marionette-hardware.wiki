@@ -1,4 +1,4 @@
-We decided even though many of the IC's used on Marionette were tested using the human body model we needed additional ESD protection.  This is largely due to the assumption that the user would probably not be wearing proper ESD protection such as; ESD jackets, wrist straps, and foot straps. 
+Even though many of the IC's used on Marionette were tested using the human body model by their manufacturers, we decided we needed additional ESD protection.  This is largely due to the assumption that the user would probably not be wearing proper ESD protection such as; ESD jackets, wrist straps, and foot straps. 
 
 Another factor for the use of additional ESD protection is the fact that all the inputs to Marionette are 90 deg male headers which makes it is likely that an ESD event would occur at one of those locations during handling.
 
